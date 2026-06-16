@@ -1,0 +1,126 @@
+body {
+    font-family: monospace;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    background-color: lightblue;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.calculator {
+    background-color: darkgray;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px black;
+    width: 320px;
+    text-align: center;
+}
+input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background-color: gray;
+    color: white;
+    font-family: monospace;
+}
+.buttons button {
+    width: 45%;
+    padding: 10px;
+    margin: 5px 2%;
+    background-color: lightblue;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.buttons button:hover {
+    background-color: blue;
+    color: white;
+}
+#result-area {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: gray;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.history-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: gray;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.history-btn:hover {
+    background-color: black;
+}
+#history-panel {
+    display: none; 
+    margin-top: 15px;
+    background-color: black;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: left;
+    max-height: 120px;
+    overflow-y: auto;
+}
+#history-panel.show {
+    display: block;
+}
+#history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#history-list li {
+    padding: 5px 0;
+    border-bottom: 1px solid gray;
+}
+body.light-mode {
+    background-color: white; 
+    color: black; 
+}
+body.light-mode .calculator {
+    background-color: lightgray; 
+    box-shadow: 0 4px 15px gray; 
+}
+body.light-mode input {
+    background-color: white; 
+    color: black; 
+    border: 1px solid darkgray;
+}
+body.light-mode #result-area {
+    background-color: lightgray;
+}
+@keyframes scaleUp {
+    0% { 
+        transform: scale(0); 
+    }
+    100% { 
+        transform: scale(1); 
+    }
+}
+.pop {
+    display: inline-block; 
+    animation: scaleUp 0.3s ease-out;
+}

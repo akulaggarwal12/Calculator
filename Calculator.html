@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Basic Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <button onclick="toggleTheme()" id="theme-btn" class="theme-toggle">
+            Toggle Light Mode
+        </button>
+        <div class="calculator">
+            <h2>Calculator</h2>
+            <input type="number" id="num1" placeholder="First number">
+            <input type="number" id="num2" placeholder="Second number">
+            <div class="buttons">
+                <button onclick="calculate('add')">Add (+)</button>
+                <button onclick="calculate('sub')">Subtract (-)</button>
+                <button onclick="calculate('mult')">Multiply (*)</button>
+                <button onclick="calculate('div')">Divide (/)</button>
+            </div>
+            <div id="result-area">
+                Result: <span id="result-value">...</span>
+            </div>
+            <button onclick="toggleHistory()" class="history-btn">View History</button>
+            <div id="history-panel" class="hidden">
+                <h3>History</h3>
+                <ul id="history-list">
+                </ul>
+            </div>
+        </div>
+        <script src="code.js"></script>
+    </body>
+</html>
